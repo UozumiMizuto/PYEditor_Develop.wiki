@@ -1,2 +1,2 @@
-仕様検討のまとめ
-https://github.com/RyutoThurusaki/PYEditor_Develop/wiki/3DCursor
+仕様検討のまとめ  
+[3DCursor](https://github.com/RyutoThurusaki/PYEditor_Develop/wiki/3DCursor)  
